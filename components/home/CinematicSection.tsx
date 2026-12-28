@@ -1,6 +1,7 @@
 "use client";
 
 import { CinematicHero } from "@/components/ui/cinematic-landing-hero";
+import { whatsappLink } from "@/lib/constants";
 
 /**
  * CinematicSection — a animação GSAP com scroll-pin no meio da página.
@@ -17,7 +18,7 @@ export function CinematicSection() {
       primaryCtaLabel="Agendar diagnóstico gratuito"
       primaryCtaHref="/diagnostico"
       secondaryCtaLabel="Falar no WhatsApp"
-      secondaryCtaHref="https://wa.me/5521971115365"
+      secondaryCtaHref={whatsappLink()}
     />
   );
 }

@@ -208,7 +208,7 @@ export function CinematicHero({
   primaryCtaLabel = "Agendar diagnóstico gratuito",
   primaryCtaHref = "/diagnostico",
   secondaryCtaLabel = "Falar no WhatsApp",
-  secondaryCtaHref = "https://wa.me/5521971115365",
+  secondaryCtaHref = "https://wa.me/5521974079029",
   className,
   ...props
 }: CinematicHeroProps) {
